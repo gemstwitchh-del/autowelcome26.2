@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autowelcome",
+  "version": "${version}",
+  "name": "Auto Welcome",
+  "description": "Automatically runs /welcome for first-time players.",
+  "environment": "client",
+  "entrypoints": { "client": ["net.toxiss.autowelcome.AutoWelcomeClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
